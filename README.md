@@ -1,6 +1,8 @@
 # Hot Take — Green Tests Don't Mean You Understand the Change
 
-[![make.fun](https://make.fun/badge/Nugroho281/hot-take-ai-agents)](https://make.fun/competitions/u-pucuys-hot-take-adf310bb)
+[![make.fun · u-pucuys-hot-take-adf310bb](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/Nugroho281/hot-take-ai-agents/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/Nugroho281/hot-take-ai-agents/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
 
 **The take:** If your agent's tests pass but you can't explain what changed, you shipped a stranger's code with your name on it.
 
